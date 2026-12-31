@@ -1,0 +1,529 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Table Reservation | The Golden Fork Restaurant</title>
+
+    <meta name="description"
+      content="Reserve your table at The Golden Fork Restaurant. Choose your preferred date, time and dining arrangements.">
+    <meta name="keywords" content="restaurant reservation, book a table, online table booking, dining reservation">
+    <meta name="author" content="The Golden Fork Restaurant">
+    <meta name="robots" content="index, follow">
+
+    <link rel="icon" href="../favicon.ico" type="image/x-icon">
+
+    <link rel="canonical" href="https://www.example.com/Pages/reservation.html">
+
+    <meta property="og:title" content="Table Reservation | The Golden Fork">
+    <meta property="og:description" content="Book your dining experience at The Golden Fork Restaurant.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="../images/restaurant-interior.jpg">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Reserve a Table">
+    <meta name="twitter:description" content="Plan your next dining experience with us.">
+  </head>
+
+  <body>
+
+    <!-- Website Header -->
+    <header>
+
+      <h1>THE GOLDEN FORK</h1>
+
+      <p>Authentic Taste. Exceptional Experience.</p>
+
+      <nav aria-label="Main Navigation">
+
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="menu.html">Our Menu</a></li>
+          <li><a href="reservation.html" aria-current="page">Reservations</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="location.html">Location</a></li>
+        </ul>
+
+      </nav>
+
+      <hr>
+
+    </header>
+
+
+    <!-- Main Content -->
+    <main>
+
+      <!-- Reservation Introduction -->
+      <section aria-labelledby="reservation-heading">
+
+        <h2 id="reservation-heading">Reserve Your Table</h2>
+
+        <p>
+          We look forward to welcoming you to The Golden Fork.
+          Complete the reservation form below to request your table.
+        </p>
+
+        <figure>
+
+          <img src="../images/restaurant-interior.jpg" alt="Comfortable dining area at The Golden Fork Restaurant"
+            width="900" height="450" loading="lazy">
+
+          <figcaption>
+            Enjoy a wonderful dining experience with us.
+          </figcaption>
+
+        </figure>
+
+      </section>
+
+
+      <hr>
+
+
+      <!-- Reservation Form -->
+      <section aria-labelledby="form-heading">
+
+        <h2 id="form-heading">Online Table Reservation Form</h2>
+
+        <form action="#" method="post">
+
+          <!-- Personal Information -->
+          <fieldset>
+
+            <legend>Personal Information</legend>
+
+            <p>
+              <label for="full-name">Full Name:</label><br>
+
+              <input type="text" id="full-name" name="full_name" placeholder="Enter your full name" minlength="2"
+                maxlength="100" autocomplete="name" required>
+            </p>
+
+
+            <p>
+              <label for="email">Email Address:</label><br>
+
+              <input type="email" id="email" name="email" placeholder="example@email.com" autocomplete="email" required>
+            </p>
+
+
+            <p>
+              <label for="phone">Phone Number:</label><br>
+
+              <input type="tel" id="phone" name="phone" placeholder="+8801XXXXXXXXX" autocomplete="tel" minlength="7"
+                maxlength="20" required>
+            </p>
+
+
+            <p>
+              <label for="country">Country:</label><br>
+
+              <select id="country" name="country" required>
+
+                <option value="">Select Your Country</option>
+                <option value="bangladesh">Bangladesh</option>
+                <option value="india">India</option>
+                <option value="pakistan">Pakistan</option>
+                <option value="nepal">Nepal</option>
+                <option value="other">Other</option>
+
+              </select>
+            </p>
+
+          </fieldset>
+
+
+          <br>
+
+
+          <!-- Reservation Details -->
+          <fieldset>
+
+            <legend>Reservation Details</legend>
+
+            <p>
+              <label for="reservation-date">Reservation Date:</label><br>
+
+              <input type="date" id="reservation-date" name="reservation_date" required>
+            </p>
+
+
+            <p>
+              <label for="reservation-time">Preferred Time:</label><br>
+
+              <input type="time" id="reservation-time" name="reservation_time" required>
+            </p>
+
+
+            <p>
+              <label for="guests">Number of Guests:</label><br>
+
+              <select id="guests" name="number_of_guests" required>
+
+                <option value="">Select Guests</option>
+                <option value="1">1 Guest</option>
+                <option value="2">2 Guests</option>
+                <option value="3">3 Guests</option>
+                <option value="4">4 Guests</option>
+                <option value="5">5 Guests</option>
+                <option value="6">6 Guests</option>
+                <option value="7">7 Guests</option>
+                <option value="8">8 Guests</option>
+                <option value="9">9 Guests</option>
+                <option value="10">10 Guests</option>
+                <option value="more">More Than 10 Guests</option>
+
+              </select>
+            </p>
+
+
+            <p>
+              <label for="seating">Preferred Seating:</label><br>
+
+              <select id="seating" name="seating_preference">
+
+                <option value="">No Preference</option>
+                <option value="indoor">Indoor Seating</option>
+                <option value="outdoor">Outdoor Seating</option>
+                <option value="window">Window Seating</option>
+                <option value="private">Private Dining</option>
+
+              </select>
+            </p>
+
+
+            <p>
+              <label for="occasion">Special Occasion:</label><br>
+
+              <select id="occasion" name="occasion">
+
+                <option value="">Select an Occasion</option>
+                <option value="birthday">Birthday</option>
+                <option value="anniversary">Anniversary</option>
+                <option value="business">Business Meeting</option>
+                <option value="family">Family Gathering</option>
+                <option value="date">Date Night</option>
+                <option value="other">Other</option>
+
+              </select>
+            </p>
+
+          </fieldset>
+
+
+          <br>
+
+
+          <!-- Additional Requests -->
+          <fieldset>
+
+            <legend>Additional Requests</legend>
+
+            <p>
+              <label for="special-requests">
+                Special Requests or Instructions:
+              </label><br>
+
+              <textarea id="special-requests" name="special_requests" rows="6" cols="40" maxlength="1000"
+                placeholder="Tell us about your special requirements..."></textarea>
+            </p>
+
+
+            <p>
+              <label for="dietary-requirements">
+                Dietary Requirements:
+              </label><br>
+
+              <select id="dietary-requirements" name="dietary_requirements">
+
+                <option value="">Select if applicable</option>
+                <option value="vegetarian">Vegetarian</option>
+                <option value="vegan">Vegan</option>
+                <option value="gluten-free">Gluten-Free</option>
+                <option value="dairy-free">Dairy-Free</option>
+                <option value="other">Other Requirements</option>
+
+              </select>
+            </p>
+
+
+            <p>
+              <label for="accessibility">
+                Accessibility Requirements:
+              </label><br>
+
+              <select id="accessibility" name="accessibility">
+
+                <option value="">No Special Requirement</option>
+                <option value="wheelchair">Wheelchair Access</option>
+                <option value="elderly">Elderly Guest Assistance</option>
+                <option value="other">Other Assistance</option>
+
+              </select>
+            </p>
+
+          </fieldset>
+
+
+          <br>
+
+
+          <!-- Terms and Conditions -->
+          <fieldset>
+
+            <legend>Confirmation & Agreement</legend>
+
+            <p>
+
+              <input type="checkbox" id="terms" name="terms" value="accepted" required>
+
+              <label for="terms">
+                I agree to the reservation terms and conditions.
+              </label>
+
+            </p>
+
+
+            <p>
+
+              <input type="checkbox" id="contact-consent" name="contact_consent" value="yes">
+
+              <label for="contact-consent">
+                I agree to receive reservation-related updates.
+              </label>
+
+            </p>
+
+          </fieldset>
+
+
+          <br>
+
+
+          <!-- Form Buttons -->
+          <button type="submit">Submit Reservation Request</button>
+
+          <button type="reset">Clear Form</button>
+
+        </form>
+
+      </section>
+
+
+      <hr>
+
+
+      <!-- Reservation Policy -->
+      <section aria-labelledby="policy-heading">
+
+        <h2 id="policy-heading">Reservation Policy</h2>
+
+        <ol>
+
+          <li>
+            Reservation requests are subject to table availability.
+          </li>
+
+          <li>
+            A reservation is not confirmed until the restaurant
+            sends a confirmation.
+          </li>
+
+          <li>
+            Please arrive on time for your reservation.
+          </li>
+
+          <li>
+            Inform us in advance if you need to cancel or change
+            your reservation.
+          </li>
+
+          <li>
+            Large group reservations may require additional
+            confirmation.
+          </li>
+
+        </ol>
+
+      </section>
+
+
+      <hr>
+
+
+      <!-- Frequently Asked Questions -->
+      <section aria-labelledby="faq-heading">
+
+        <h2 id="faq-heading">Frequently Asked Questions</h2>
+
+        <details>
+
+          <summary>How can I reserve a table?</summary>
+
+          <p>
+            Complete the online reservation form with your
+            contact details and preferred dining information.
+          </p>
+
+        </details>
+
+
+        <details>
+
+          <summary>Is my reservation confirmed immediately?</summary>
+
+          <p>
+            No. Your reservation is confirmed only after
+            receiving confirmation from the restaurant.
+          </p>
+
+        </details>
+
+
+        <details>
+
+          <summary>Can I change my reservation?</summary>
+
+          <p>
+            Contact our restaurant directly to request
+            a change in your reservation.
+          </p>
+
+        </details>
+
+
+        <details>
+
+          <summary>Can I reserve a table for a large group?</summary>
+
+          <p>
+            Yes. Please contact our restaurant for large
+            group arrangements.
+          </p>
+
+        </details>
+
+
+        <details>
+
+          <summary>Can I request special dietary arrangements?</summary>
+
+          <p>
+            Yes. Mention your requirements in the
+            additional requests section.
+          </p>
+
+        </details>
+
+      </section>
+
+
+      <hr>
+
+
+      <!-- Direct Contact -->
+      <section aria-labelledby="contact-heading">
+
+        <h2 id="contact-heading">Need Reservation Assistance?</h2>
+
+        <p>
+          If you need help with your reservation, contact our team.
+        </p>
+
+        <address>
+
+          The Golden Fork Restaurant<br>
+          Phone: <a href="tel:+8801000000000">+880 1000-000000</a><br>
+          Email: <a href="mailto:info@example.com">info@example.com</a>
+
+        </address>
+
+        <p>
+          <a href="contact.html">Visit Our Contact Page</a>
+        </p>
+
+      </section>
+
+    </main>
+
+
+    <hr>
+
+
+    <!-- Website Footer -->
+    <footer>
+
+      <section>
+
+        <h2>THE GOLDEN FORK</h2>
+
+        <p>Authentic Taste. Exceptional Experience.</p>
+
+      </section>
+
+
+      <section>
+
+        <h3>Quick Links</h3>
+
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="menu.html">Our Menu</a></li>
+          <li><a href="reservation.html">Reservations</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="location.html">Location</a></li>
+        </ul>
+
+      </section>
+
+
+      <section>
+
+        <h3>Opening Hours</h3>
+
+        <p>Monday - Friday: 10:00 AM - 10:00 PM</p>
+        <p>Saturday - Sunday: 11:00 AM - 11:00 PM</p>
+
+      </section>
+
+
+      <section>
+
+        <h3>Contact Information</h3>
+
+        <address>
+          The Golden Fork Restaurant<br>
+          Your Street Address<br>
+          Your City, Your Country<br>
+          Phone: +880 1XXXXXXXXX<br>
+          Email: info@example.com
+        </address>
+
+      </section>
+
+
+      <hr>
+
+      <p>
+        &copy; 2026 The Golden Fork Restaurant.
+        All Rights Reserved.
+      </p>
+
+      <p>
+        <a href="../index.html">Back to Home</a>
+      </p>
+
+    </footer>
+
+  </body>
+
+</html>
+```
